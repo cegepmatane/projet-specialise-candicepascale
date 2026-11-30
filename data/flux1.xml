@@ -15,14 +15,14 @@ window.onunhandledrejection = function(evt) { __capturedErrors.push(evt.reason);
 <meta
   name="sentry-config"
   data-js-dsn=""
-  data-js-release="e41831f8e88fe40ea47f856128b5e68ebe68df10"
+  data-js-release="2b26b7afe56f21a168135d38a28cf8722f3ac521"
   data-js-environment="production"
   data-js-project="mkt"
 >
 
-    <meta name="edge-experiment-treatments" content="wpp_curator_h2.control.ursula.3ed1805d-a85d-aa48-49fe-f95f8fdc9d04.m.s,ae_deprecation.control.ursula.1fe6c3e2-29a0-2aec-a03c-bd01b9a1e51d.a.c">
-<meta name="experiment-treatments" content="wpp_curator_h2.control.ursula.010f882d-8a92-492a-b923-39c91254ce21.m.s,ae_deprecation.treatment.ursula.f73a758e-d8cf-4139-bab3-746f78919266.a.c">
-<meta name="experiment-token" content="b057adf6f0c5de3c7d53ea328747b23c4c6df4dd">
+    <meta name="edge-experiment-treatments" content="wpp_curator_h2.control.ursula.ac1206ae-260c-6c2b-6eb2-b3e21785b69b.m.s,ae_deprecation.treatment.ursula.27a3dc77-2fa6-bedf-b04a-6055181dc0dd.a.c">
+<meta name="experiment-treatments" content="wpp_curator_h2.control.ursula.7017e7e5-144f-4883-8686-686ee63be41c.m.s,ae_deprecation.control.ursula.91c9c2d5-8bc6-491f-a74f-f0dd0860ada3.a.c">
+<meta name="experiment-token" content="b057adf6d9b2f309b1fd52248495b05d305872c9">
     
 
     <script>(() => {
@@ -484,7 +484,7 @@ window.onunhandledrejection = function(evt) { __capturedErrors.push(evt.reason);
 
 
         <script type="application/json" data-js-script-registry>
-          [{"critical":true,"path":"https://b.stripecdn.com/mkt-statics-srv/assets/v1-Page-HTTQPVNC.js"},{"critical":true,"path":"https://b.stripecdn.com/mkt-statics-srv/assets/v1-RefreshedSiteHeader-IKPTOEOS.js"},{"critical":true,"path":"https://b.stripecdn.com/mkt-statics-srv/assets/v1-DashboardLoginLink-IGNUNX2S.js"},{"critical":true,"path":"https://b.stripecdn.com/mkt-statics-srv/assets/v1-RefreshedMobileMenu-ESVHBDKU.js"},{"critical":true,"path":"https://b.stripecdn.com/mkt-statics-srv/assets/v1-RefreshedProductsNavGroup-6RNRSGN4.js"},{"critical":true,"path":"https://b.stripecdn.com/mkt-statics-srv/assets/v1-HorizontalOverflowContainer-LWVRBLC4.js"},{"critical":true,"path":"https://b.stripecdn.com/mkt-statics-srv/assets/v1-Gradient-ZGMNR257.js"},{"critical":true,"path":"https://b.stripecdn.com/mkt-statics-srv/assets/v1-SegmentedControl-F55VBFLC.js"},{"critical":false,"path":"https://b.stripecdn.com/mkt-statics-srv/assets/v1-UpdateCard-REHW3ALP.js"},{"critical":false,"path":"https://b.stripecdn.com/mkt-statics-srv/assets/v1-FullWidthCarousel-KPKLUVDK.js"},{"critical":false,"path":"https://b.stripecdn.com/mkt-statics-srv/assets/v1-FooterCta-MEVS3TBQ.js"},{"critical":false,"path":"https://b.stripecdn.com/mkt-statics-srv/assets/v1-TextInput-ZWMZPBKC.js"},{"critical":false,"path":"https://b.stripecdn.com/mkt-statics-srv/assets/v1-Form-RPIXX4JL.js"},{"critical":false,"path":"https://b.stripecdn.com/mkt-statics-srv/assets/v1-PrivacyNotice-X2O2NG52.js"},{"critical":false,"path":"https://b.stripecdn.com/mkt-statics-srv/assets/v1-LocaleControl-4DFJPNI7.js"},{"critical":false,"path":"https://b.stripecdn.com/mkt-statics-srv/assets/v1-NewsletterSignup-KL4YJS6I.js"},{"critical":true,"path":"https://b.stripecdn.com/mkt-statics-srv/assets/v1-Page-W2DXCOD3.js"},{"critical":true,"path":"https://b.stripecdn.com/mkt-statics-srv/assets/v1-Sentry-6BMB6JDF.js"},{"critical":true,"path":"https://b.stripecdn.com/mkt-statics-srv/assets/v1-EnforceSameSiteLaxOnCookies-5NDXH4YF.js"},{"critical":true,"path":"https://b.stripecdn.com/mkt-statics-srv/assets/v1-LoaderScript-2JWLLRVY.js"},{"critical":true,"path":"https://b.stripecdn.com/mkt-statics-srv/assets/v1-Loader-RQCVMCKU.js"},{"critical":true,"path":"https://b.stripecdn.com/mkt-statics-srv/assets/v1-Container-RTHWQAHT.js"},{"critical":true,"path":"https://b.stripecdn.com/mkt-statics-srv/assets/v1-UniversalChatInitializer-GGP6OQ2B.js"},{"critical":true,"path":"https://b.stripecdn.com/mkt-statics-srv/assets/v1-Notification-ZZRXHJPY.js"},{"critical":true,"path":"https://b.stripecdn.com/mkt-statics-srv/assets/v1-ScrollDepthTracker-VF5ENCXA.js"},{"critical":true,"path":"https://b.stripecdn.com/mkt-statics-srv/assets/v1-MonitorWebVitals-XW6TZIB7.js"}]
+          [{"critical":true,"path":"https://b.stripecdn.com/mkt-statics-srv/assets/v1-Page-HTTQPVNC.js"},{"critical":true,"path":"https://b.stripecdn.com/mkt-statics-srv/assets/v1-RefreshedSiteHeader-IKPTOEOS.js"},{"critical":true,"path":"https://b.stripecdn.com/mkt-statics-srv/assets/v1-DashboardLoginLink-IGNUNX2S.js"},{"critical":true,"path":"https://b.stripecdn.com/mkt-statics-srv/assets/v1-RefreshedMobileMenu-ESVHBDKU.js"},{"critical":true,"path":"https://b.stripecdn.com/mkt-statics-srv/assets/v1-RefreshedProductsNavGroup-6RNRSGN4.js"},{"critical":true,"path":"https://b.stripecdn.com/mkt-statics-srv/assets/v1-HorizontalOverflowContainer-LWVRBLC4.js"},{"critical":true,"path":"https://b.stripecdn.com/mkt-statics-srv/assets/v1-Gradient-ZGMNR257.js"},{"critical":true,"path":"https://b.stripecdn.com/mkt-statics-srv/assets/v1-SegmentedControl-F55VBFLC.js"},{"critical":false,"path":"https://b.stripecdn.com/mkt-statics-srv/assets/v1-UpdateCard-REHW3ALP.js"},{"critical":false,"path":"https://b.stripecdn.com/mkt-statics-srv/assets/v1-FullWidthCarousel-KPKLUVDK.js"},{"critical":false,"path":"https://b.stripecdn.com/mkt-statics-srv/assets/v1-FooterCta-MEVS3TBQ.js"},{"critical":false,"path":"https://b.stripecdn.com/mkt-statics-srv/assets/v1-TextInput-ZWMZPBKC.js"},{"critical":false,"path":"https://b.stripecdn.com/mkt-statics-srv/assets/v1-Form-RPIXX4JL.js"},{"critical":false,"path":"https://b.stripecdn.com/mkt-statics-srv/assets/v1-PrivacyNotice-X2O2NG52.js"},{"critical":false,"path":"https://b.stripecdn.com/mkt-statics-srv/assets/v1-LocaleControl-4DFJPNI7.js"},{"critical":false,"path":"https://b.stripecdn.com/mkt-statics-srv/assets/v1-NewsletterSignup-KL4YJS6I.js"},{"critical":true,"path":"https://b.stripecdn.com/mkt-statics-srv/assets/v1-Page-W2DXCOD3.js"},{"critical":true,"path":"https://b.stripecdn.com/mkt-statics-srv/assets/v1-Sentry-6BMB6JDF.js"},{"critical":true,"path":"https://b.stripecdn.com/mkt-statics-srv/assets/v1-EnforceSameSiteLaxOnCookies-5NDXH4YF.js"},{"critical":true,"path":"https://b.stripecdn.com/mkt-statics-srv/assets/v1-LoaderScript-2JWLLRVY.js"},{"critical":true,"path":"https://b.stripecdn.com/mkt-statics-srv/assets/v1-Loader-RQCVMCKU.js"},{"critical":true,"path":"https://b.stripecdn.com/mkt-statics-srv/assets/v1-Container-RTHWQAHT.js"},{"critical":true,"path":"https://b.stripecdn.com/mkt-statics-srv/assets/v1-UniversalChatInitializer-FJ3PAMEW.js"},{"critical":true,"path":"https://b.stripecdn.com/mkt-statics-srv/assets/v1-Notification-ZZRXHJPY.js"},{"critical":true,"path":"https://b.stripecdn.com/mkt-statics-srv/assets/v1-ScrollDepthTracker-VF5ENCXA.js"},{"critical":true,"path":"https://b.stripecdn.com/mkt-statics-srv/assets/v1-MonitorWebVitals-XW6TZIB7.js"}]
         </script>
       
 
@@ -1299,216 +1299,6 @@ window.onunhandledrejection = function(evt) { __capturedErrors.push(evt.reason);
 >
   <a
     class="RefreshedNavItem__link"
-    href="/managed-payments"
-    data-js-controller='AnalyticsButton'
-    data-analytics-category='Navigation'
-    data-analytics-action='Clicked'
-    data-analytics-label='global_nav__products__managed_payments'
-    
-    tabindex="-1"
-    data-testid="header-products-global-payments-managed-payments-nav-item"
-  >
-    <div class="RefreshedNavItem__content">
-      <span class="RefreshedNavItem__label">
-        Managed Payments
-        &nbsp;<svg
-  class="
-    RefreshedHoverArrow
-    RefreshedNavItem__arrow
-  "
-  width="10"
-  height="8"
-  viewBox="0 0 10 8"
-  aria-hidden="true"
->
-<path d="M9.28027 3.4375L9.75195 3.91309L9.28027 4.3877L5.87012 7.8252L4.91113 6.87402L7.18066 4.58691H0V3.2373H7.18066L4.91113 0.951172L5.87012 0L9.28027 3.4375Z" fill="currentColor" />
-</svg>
-      </span>
-      
-        <p class="RefreshedNavItem__body">
-          Merchant of record solution
-        </p>
-      
-    </div>
-  </a>
-</li>
-                
-                  <li
-  class="
-    RefreshedNavItem
-    
-  "
->
-  <a
-    class="RefreshedNavItem__link"
-    href="/payments/payment-links"
-    data-js-controller='AnalyticsButton'
-    data-analytics-category='Navigation'
-    data-analytics-action='Clicked'
-    data-analytics-label='global_nav__products__payment_links'
-    
-    tabindex="-1"
-    data-testid="header-products-global-payments-payment-links-nav-item"
-  >
-    <div class="RefreshedNavItem__content">
-      <span class="RefreshedNavItem__label">
-        Payment links
-        &nbsp;<svg
-  class="
-    RefreshedHoverArrow
-    RefreshedNavItem__arrow
-  "
-  width="10"
-  height="8"
-  viewBox="0 0 10 8"
-  aria-hidden="true"
->
-<path d="M9.28027 3.4375L9.75195 3.91309L9.28027 4.3877L5.87012 7.8252L4.91113 6.87402L7.18066 4.58691H0V3.2373H7.18066L4.91113 0.951172L5.87012 0L9.28027 3.4375Z" fill="currentColor" />
-</svg>
-      </span>
-      
-        <p class="RefreshedNavItem__body">
-          No-code payments
-        </p>
-      
-    </div>
-  </a>
-</li>
-                
-                  <li
-  class="
-    RefreshedNavItem
-    
-  "
->
-  <a
-    class="RefreshedNavItem__link"
-    href="/payments/checkout"
-    data-js-controller='AnalyticsButton'
-    data-analytics-category='Navigation'
-    data-analytics-action='Clicked'
-    data-analytics-label='global_nav__products__checkout'
-    
-    tabindex="-1"
-    data-testid="header-products-global-payments-checkout-links-nav-item"
-  >
-    <div class="RefreshedNavItem__content">
-      <span class="RefreshedNavItem__label">
-        Checkout
-        &nbsp;<svg
-  class="
-    RefreshedHoverArrow
-    RefreshedNavItem__arrow
-  "
-  width="10"
-  height="8"
-  viewBox="0 0 10 8"
-  aria-hidden="true"
->
-<path d="M9.28027 3.4375L9.75195 3.91309L9.28027 4.3877L5.87012 7.8252L4.91113 6.87402L7.18066 4.58691H0V3.2373H7.18066L4.91113 0.951172L5.87012 0L9.28027 3.4375Z" fill="currentColor" />
-</svg>
-      </span>
-      
-        <p class="RefreshedNavItem__body">
-          Prebuilt payment UIs
-        </p>
-      
-    </div>
-  </a>
-</li>
-                
-                  <li
-  class="
-    RefreshedNavItem
-    
-  "
->
-  <a
-    class="RefreshedNavItem__link"
-    href="/payments/elements"
-    data-js-controller='AnalyticsButton'
-    data-analytics-category='Navigation'
-    data-analytics-action='Clicked'
-    data-analytics-label='global_nav__products__elements'
-    
-    tabindex="-1"
-    data-testid="header-products-global-payments-elements-nav-item"
-  >
-    <div class="RefreshedNavItem__content">
-      <span class="RefreshedNavItem__label">
-        Elements
-        &nbsp;<svg
-  class="
-    RefreshedHoverArrow
-    RefreshedNavItem__arrow
-  "
-  width="10"
-  height="8"
-  viewBox="0 0 10 8"
-  aria-hidden="true"
->
-<path d="M9.28027 3.4375L9.75195 3.91309L9.28027 4.3877L5.87012 7.8252L4.91113 6.87402L7.18066 4.58691H0V3.2373H7.18066L4.91113 0.951172L5.87012 0L9.28027 3.4375Z" fill="currentColor" />
-</svg>
-      </span>
-      
-        <p class="RefreshedNavItem__body">
-          Flexible UI components
-        </p>
-      
-    </div>
-  </a>
-</li>
-                
-                  <li
-  class="
-    RefreshedNavItem
-    
-  "
->
-  <a
-    class="RefreshedNavItem__link"
-    href="/payments/payment-methods"
-    data-js-controller='AnalyticsButton'
-    data-analytics-category='Navigation'
-    data-analytics-action='Clicked'
-    data-analytics-label='global_nav__products__payment_methods'
-    
-    tabindex="-1"
-    data-testid="header-products-global-payments-payment-methods-nav-item"
-  >
-    <div class="RefreshedNavItem__content">
-      <span class="RefreshedNavItem__label">
-        Payment methods
-        &nbsp;<svg
-  class="
-    RefreshedHoverArrow
-    RefreshedNavItem__arrow
-  "
-  width="10"
-  height="8"
-  viewBox="0 0 10 8"
-  aria-hidden="true"
->
-<path d="M9.28027 3.4375L9.75195 3.91309L9.28027 4.3877L5.87012 7.8252L4.91113 6.87402L7.18066 4.58691H0V3.2373H7.18066L4.91113 0.951172L5.87012 0L9.28027 3.4375Z" fill="currentColor" />
-</svg>
-      </span>
-      
-        <p class="RefreshedNavItem__body">
-          Access to 125+
-        </p>
-      
-    </div>
-  </a>
-</li>
-                
-                  <li
-  class="
-    RefreshedNavItem
-    
-  "
->
-  <a
-    class="RefreshedNavItem__link"
     href="/terminal"
     data-js-controller='AnalyticsButton'
     data-analytics-category='Navigation'
@@ -1551,18 +1341,18 @@ window.onunhandledrejection = function(evt) { __capturedErrors.push(evt.reason);
 >
   <a
     class="RefreshedNavItem__link"
-    href="/authorization-boost"
+    href="/use-cases/agentic-commerce"
     data-js-controller='AnalyticsButton'
     data-analytics-category='Navigation'
     data-analytics-action='Clicked'
-    data-analytics-label='global_nav__products__authorization_boost'
+    data-analytics-label='global_nav__products__agentic_commerce'
     
     tabindex="-1"
-    data-testid="header-products-global-payments-authorization-nav-item"
+    data-testid="header-products-global-payments-agentic-commerce-nav-item"
   >
     <div class="RefreshedNavItem__content">
       <span class="RefreshedNavItem__label">
-        Authorization Boost
+        Agentic commerce
         &nbsp;<svg
   class="
     RefreshedHoverArrow
@@ -1578,7 +1368,133 @@ window.onunhandledrejection = function(evt) { __capturedErrors.push(evt.reason);
       </span>
       
         <p class="RefreshedNavItem__body">
-          Acceptance optimizations
+          Buy, sell, or build with agents
+        </p>
+      
+    </div>
+  </a>
+</li>
+                
+                  <li
+  class="
+    RefreshedNavItem
+    
+  "
+>
+  <a
+    class="RefreshedNavItem__link"
+    href="/managed-payments"
+    data-js-controller='AnalyticsButton'
+    data-analytics-category='Navigation'
+    data-analytics-action='Clicked'
+    data-analytics-label='global_nav__products__managed_payments'
+    
+    tabindex="-1"
+    data-testid="header-products-global-payments-managed-payments-nav-item"
+  >
+    <div class="RefreshedNavItem__content">
+      <span class="RefreshedNavItem__label">
+        Managed Payments
+        &nbsp;<svg
+  class="
+    RefreshedHoverArrow
+    RefreshedNavItem__arrow
+  "
+  width="10"
+  height="8"
+  viewBox="0 0 10 8"
+  aria-hidden="true"
+>
+<path d="M9.28027 3.4375L9.75195 3.91309L9.28027 4.3877L5.87012 7.8252L4.91113 6.87402L7.18066 4.58691H0V3.2373H7.18066L4.91113 0.951172L5.87012 0L9.28027 3.4375Z" fill="currentColor" />
+</svg>
+      </span>
+      
+        <p class="RefreshedNavItem__body">
+          Merchant of record solution
+        </p>
+      
+    </div>
+  </a>
+</li>
+                
+                  <li
+  class="
+    RefreshedNavItem
+    
+  "
+>
+  <a
+    class="RefreshedNavItem__link"
+    href="/checkout"
+    data-js-controller='AnalyticsButton'
+    data-analytics-category='Navigation'
+    data-analytics-action='Clicked'
+    data-analytics-label='global_nav__products__checkout'
+    
+    tabindex="-1"
+    data-testid="header-products-global-payments-checkout-links-nav-item"
+  >
+    <div class="RefreshedNavItem__content">
+      <span class="RefreshedNavItem__label">
+        Checkout
+        &nbsp;<svg
+  class="
+    RefreshedHoverArrow
+    RefreshedNavItem__arrow
+  "
+  width="10"
+  height="8"
+  viewBox="0 0 10 8"
+  aria-hidden="true"
+>
+<path d="M9.28027 3.4375L9.75195 3.91309L9.28027 4.3877L5.87012 7.8252L4.91113 6.87402L7.18066 4.58691H0V3.2373H7.18066L4.91113 0.951172L5.87012 0L9.28027 3.4375Z" fill="currentColor" />
+</svg>
+      </span>
+      
+        <p class="RefreshedNavItem__body">
+          Optimized payment experiences
+        </p>
+      
+    </div>
+  </a>
+</li>
+                
+                  <li
+  class="
+    RefreshedNavItem
+    
+  "
+>
+  <a
+    class="RefreshedNavItem__link"
+    href="/checkout/payment-links"
+    data-js-controller='AnalyticsButton'
+    data-analytics-category='Navigation'
+    data-analytics-action='Clicked'
+    data-analytics-label='global_nav__products__payment_links'
+    
+    tabindex="-1"
+    data-testid="header-products-global-payments-payment-links-nav-item"
+  >
+    <div class="RefreshedNavItem__content">
+      <span class="RefreshedNavItem__label">
+        Payment links
+        &nbsp;<svg
+  class="
+    RefreshedHoverArrow
+    RefreshedNavItem__arrow
+  "
+  width="10"
+  height="8"
+  viewBox="0 0 10 8"
+  aria-hidden="true"
+>
+<path d="M9.28027 3.4375L9.75195 3.91309L9.28027 4.3877L5.87012 7.8252L4.91113 6.87402L7.18066 4.58691H0V3.2373H7.18066L4.91113 0.951172L5.87012 0L9.28027 3.4375Z" fill="currentColor" />
+</svg>
+      </span>
+      
+        <p class="RefreshedNavItem__body">
+          No-code payments
         </p>
       
     </div>
@@ -1635,6 +1551,48 @@ window.onunhandledrejection = function(evt) { __capturedErrors.push(evt.reason);
 >
   <a
     class="RefreshedNavItem__link"
+    href="/payments/payment-methods"
+    data-js-controller='AnalyticsButton'
+    data-analytics-category='Navigation'
+    data-analytics-action='Clicked'
+    data-analytics-label='global_nav__products__payment_methods'
+    
+    tabindex="-1"
+    data-testid="header-products-global-payments-payment-methods-nav-item"
+  >
+    <div class="RefreshedNavItem__content">
+      <span class="RefreshedNavItem__label">
+        Payment methods
+        &nbsp;<svg
+  class="
+    RefreshedHoverArrow
+    RefreshedNavItem__arrow
+  "
+  width="10"
+  height="8"
+  viewBox="0 0 10 8"
+  aria-hidden="true"
+>
+<path d="M9.28027 3.4375L9.75195 3.91309L9.28027 4.3877L5.87012 7.8252L4.91113 6.87402L7.18066 4.58691H0V3.2373H7.18066L4.91113 0.951172L5.87012 0L9.28027 3.4375Z" fill="currentColor" />
+</svg>
+      </span>
+      
+        <p class="RefreshedNavItem__body">
+          Access to 125+
+        </p>
+      
+    </div>
+  </a>
+</li>
+                
+                  <li
+  class="
+    RefreshedNavItem
+    
+  "
+>
+  <a
+    class="RefreshedNavItem__link"
     href="/financial-connections"
     data-js-controller='AnalyticsButton'
     data-analytics-category='Navigation'
@@ -1663,6 +1621,48 @@ window.onunhandledrejection = function(evt) { __capturedErrors.push(evt.reason);
       
         <p class="RefreshedNavItem__body">
           Linked financial account data
+        </p>
+      
+    </div>
+  </a>
+</li>
+                
+                  <li
+  class="
+    RefreshedNavItem
+    
+  "
+>
+  <a
+    class="RefreshedNavItem__link"
+    href="/authorization-boost"
+    data-js-controller='AnalyticsButton'
+    data-analytics-category='Navigation'
+    data-analytics-action='Clicked'
+    data-analytics-label='global_nav__products__authorization_boost'
+    
+    tabindex="-1"
+    data-testid="header-products-global-payments-authorization-nav-item"
+  >
+    <div class="RefreshedNavItem__content">
+      <span class="RefreshedNavItem__label">
+        Authorization Boost
+        &nbsp;<svg
+  class="
+    RefreshedHoverArrow
+    RefreshedNavItem__arrow
+  "
+  width="10"
+  height="8"
+  viewBox="0 0 10 8"
+  aria-hidden="true"
+>
+<path d="M9.28027 3.4375L9.75195 3.91309L9.28027 4.3877L5.87012 7.8252L4.91113 6.87402L7.18066 4.58691H0V3.2373H7.18066L4.91113 0.951172L5.87012 0L9.28027 3.4375Z" fill="currentColor" />
+</svg>
+      </span>
+      
+        <p class="RefreshedNavItem__body">
+          Acceptance optimizations
         </p>
       
     </div>
@@ -5101,216 +5101,6 @@ window.onunhandledrejection = function(evt) { __capturedErrors.push(evt.reason);
 >
   <a
     class="RefreshedNavItem__link"
-    href="/managed-payments"
-    data-js-controller='AnalyticsButton'
-    data-analytics-category='Navigation'
-    data-analytics-action='Clicked'
-    data-analytics-label='global_nav__products__managed_payments'
-    
-    tabindex="-1"
-    data-testid="header-products-global-payments-managed-payments-nav-item"
-  >
-    <div class="RefreshedNavItem__content">
-      <span class="RefreshedNavItem__label">
-        Managed Payments
-        &nbsp;<svg
-  class="
-    RefreshedHoverArrow
-    RefreshedNavItem__arrow
-  "
-  width="10"
-  height="8"
-  viewBox="0 0 10 8"
-  aria-hidden="true"
->
-<path d="M9.28027 3.4375L9.75195 3.91309L9.28027 4.3877L5.87012 7.8252L4.91113 6.87402L7.18066 4.58691H0V3.2373H7.18066L4.91113 0.951172L5.87012 0L9.28027 3.4375Z" fill="currentColor" />
-</svg>
-      </span>
-      
-        <p class="RefreshedNavItem__body">
-          Merchant of record solution
-        </p>
-      
-    </div>
-  </a>
-</li>
-              
-                <li
-  class="
-    RefreshedNavItem
-    
-  "
->
-  <a
-    class="RefreshedNavItem__link"
-    href="/payments/payment-links"
-    data-js-controller='AnalyticsButton'
-    data-analytics-category='Navigation'
-    data-analytics-action='Clicked'
-    data-analytics-label='global_nav__products__payment_links'
-    
-    tabindex="-1"
-    data-testid="header-products-global-payments-payment-links-nav-item"
-  >
-    <div class="RefreshedNavItem__content">
-      <span class="RefreshedNavItem__label">
-        Payment links
-        &nbsp;<svg
-  class="
-    RefreshedHoverArrow
-    RefreshedNavItem__arrow
-  "
-  width="10"
-  height="8"
-  viewBox="0 0 10 8"
-  aria-hidden="true"
->
-<path d="M9.28027 3.4375L9.75195 3.91309L9.28027 4.3877L5.87012 7.8252L4.91113 6.87402L7.18066 4.58691H0V3.2373H7.18066L4.91113 0.951172L5.87012 0L9.28027 3.4375Z" fill="currentColor" />
-</svg>
-      </span>
-      
-        <p class="RefreshedNavItem__body">
-          No-code payments
-        </p>
-      
-    </div>
-  </a>
-</li>
-              
-                <li
-  class="
-    RefreshedNavItem
-    
-  "
->
-  <a
-    class="RefreshedNavItem__link"
-    href="/payments/checkout"
-    data-js-controller='AnalyticsButton'
-    data-analytics-category='Navigation'
-    data-analytics-action='Clicked'
-    data-analytics-label='global_nav__products__checkout'
-    
-    tabindex="-1"
-    data-testid="header-products-global-payments-checkout-links-nav-item"
-  >
-    <div class="RefreshedNavItem__content">
-      <span class="RefreshedNavItem__label">
-        Checkout
-        &nbsp;<svg
-  class="
-    RefreshedHoverArrow
-    RefreshedNavItem__arrow
-  "
-  width="10"
-  height="8"
-  viewBox="0 0 10 8"
-  aria-hidden="true"
->
-<path d="M9.28027 3.4375L9.75195 3.91309L9.28027 4.3877L5.87012 7.8252L4.91113 6.87402L7.18066 4.58691H0V3.2373H7.18066L4.91113 0.951172L5.87012 0L9.28027 3.4375Z" fill="currentColor" />
-</svg>
-      </span>
-      
-        <p class="RefreshedNavItem__body">
-          Prebuilt payment UIs
-        </p>
-      
-    </div>
-  </a>
-</li>
-              
-                <li
-  class="
-    RefreshedNavItem
-    
-  "
->
-  <a
-    class="RefreshedNavItem__link"
-    href="/payments/elements"
-    data-js-controller='AnalyticsButton'
-    data-analytics-category='Navigation'
-    data-analytics-action='Clicked'
-    data-analytics-label='global_nav__products__elements'
-    
-    tabindex="-1"
-    data-testid="header-products-global-payments-elements-nav-item"
-  >
-    <div class="RefreshedNavItem__content">
-      <span class="RefreshedNavItem__label">
-        Elements
-        &nbsp;<svg
-  class="
-    RefreshedHoverArrow
-    RefreshedNavItem__arrow
-  "
-  width="10"
-  height="8"
-  viewBox="0 0 10 8"
-  aria-hidden="true"
->
-<path d="M9.28027 3.4375L9.75195 3.91309L9.28027 4.3877L5.87012 7.8252L4.91113 6.87402L7.18066 4.58691H0V3.2373H7.18066L4.91113 0.951172L5.87012 0L9.28027 3.4375Z" fill="currentColor" />
-</svg>
-      </span>
-      
-        <p class="RefreshedNavItem__body">
-          Flexible UI components
-        </p>
-      
-    </div>
-  </a>
-</li>
-              
-                <li
-  class="
-    RefreshedNavItem
-    
-  "
->
-  <a
-    class="RefreshedNavItem__link"
-    href="/payments/payment-methods"
-    data-js-controller='AnalyticsButton'
-    data-analytics-category='Navigation'
-    data-analytics-action='Clicked'
-    data-analytics-label='global_nav__products__payment_methods'
-    
-    tabindex="-1"
-    data-testid="header-products-global-payments-payment-methods-nav-item"
-  >
-    <div class="RefreshedNavItem__content">
-      <span class="RefreshedNavItem__label">
-        Payment methods
-        &nbsp;<svg
-  class="
-    RefreshedHoverArrow
-    RefreshedNavItem__arrow
-  "
-  width="10"
-  height="8"
-  viewBox="0 0 10 8"
-  aria-hidden="true"
->
-<path d="M9.28027 3.4375L9.75195 3.91309L9.28027 4.3877L5.87012 7.8252L4.91113 6.87402L7.18066 4.58691H0V3.2373H7.18066L4.91113 0.951172L5.87012 0L9.28027 3.4375Z" fill="currentColor" />
-</svg>
-      </span>
-      
-        <p class="RefreshedNavItem__body">
-          Access to 125+
-        </p>
-      
-    </div>
-  </a>
-</li>
-              
-                <li
-  class="
-    RefreshedNavItem
-    
-  "
->
-  <a
-    class="RefreshedNavItem__link"
     href="/terminal"
     data-js-controller='AnalyticsButton'
     data-analytics-category='Navigation'
@@ -5353,18 +5143,18 @@ window.onunhandledrejection = function(evt) { __capturedErrors.push(evt.reason);
 >
   <a
     class="RefreshedNavItem__link"
-    href="/authorization-boost"
+    href="/use-cases/agentic-commerce"
     data-js-controller='AnalyticsButton'
     data-analytics-category='Navigation'
     data-analytics-action='Clicked'
-    data-analytics-label='global_nav__products__authorization_boost'
+    data-analytics-label='global_nav__products__agentic_commerce'
     
     tabindex="-1"
-    data-testid="header-products-global-payments-authorization-nav-item"
+    data-testid="header-products-global-payments-agentic-commerce-nav-item"
   >
     <div class="RefreshedNavItem__content">
       <span class="RefreshedNavItem__label">
-        Authorization Boost
+        Agentic commerce
         &nbsp;<svg
   class="
     RefreshedHoverArrow
@@ -5380,7 +5170,133 @@ window.onunhandledrejection = function(evt) { __capturedErrors.push(evt.reason);
       </span>
       
         <p class="RefreshedNavItem__body">
-          Acceptance optimizations
+          Buy, sell, or build with agents
+        </p>
+      
+    </div>
+  </a>
+</li>
+              
+                <li
+  class="
+    RefreshedNavItem
+    
+  "
+>
+  <a
+    class="RefreshedNavItem__link"
+    href="/managed-payments"
+    data-js-controller='AnalyticsButton'
+    data-analytics-category='Navigation'
+    data-analytics-action='Clicked'
+    data-analytics-label='global_nav__products__managed_payments'
+    
+    tabindex="-1"
+    data-testid="header-products-global-payments-managed-payments-nav-item"
+  >
+    <div class="RefreshedNavItem__content">
+      <span class="RefreshedNavItem__label">
+        Managed Payments
+        &nbsp;<svg
+  class="
+    RefreshedHoverArrow
+    RefreshedNavItem__arrow
+  "
+  width="10"
+  height="8"
+  viewBox="0 0 10 8"
+  aria-hidden="true"
+>
+<path d="M9.28027 3.4375L9.75195 3.91309L9.28027 4.3877L5.87012 7.8252L4.91113 6.87402L7.18066 4.58691H0V3.2373H7.18066L4.91113 0.951172L5.87012 0L9.28027 3.4375Z" fill="currentColor" />
+</svg>
+      </span>
+      
+        <p class="RefreshedNavItem__body">
+          Merchant of record solution
+        </p>
+      
+    </div>
+  </a>
+</li>
+              
+                <li
+  class="
+    RefreshedNavItem
+    
+  "
+>
+  <a
+    class="RefreshedNavItem__link"
+    href="/checkout"
+    data-js-controller='AnalyticsButton'
+    data-analytics-category='Navigation'
+    data-analytics-action='Clicked'
+    data-analytics-label='global_nav__products__checkout'
+    
+    tabindex="-1"
+    data-testid="header-products-global-payments-checkout-links-nav-item"
+  >
+    <div class="RefreshedNavItem__content">
+      <span class="RefreshedNavItem__label">
+        Checkout
+        &nbsp;<svg
+  class="
+    RefreshedHoverArrow
+    RefreshedNavItem__arrow
+  "
+  width="10"
+  height="8"
+  viewBox="0 0 10 8"
+  aria-hidden="true"
+>
+<path d="M9.28027 3.4375L9.75195 3.91309L9.28027 4.3877L5.87012 7.8252L4.91113 6.87402L7.18066 4.58691H0V3.2373H7.18066L4.91113 0.951172L5.87012 0L9.28027 3.4375Z" fill="currentColor" />
+</svg>
+      </span>
+      
+        <p class="RefreshedNavItem__body">
+          Optimized payment experiences
+        </p>
+      
+    </div>
+  </a>
+</li>
+              
+                <li
+  class="
+    RefreshedNavItem
+    
+  "
+>
+  <a
+    class="RefreshedNavItem__link"
+    href="/checkout/payment-links"
+    data-js-controller='AnalyticsButton'
+    data-analytics-category='Navigation'
+    data-analytics-action='Clicked'
+    data-analytics-label='global_nav__products__payment_links'
+    
+    tabindex="-1"
+    data-testid="header-products-global-payments-payment-links-nav-item"
+  >
+    <div class="RefreshedNavItem__content">
+      <span class="RefreshedNavItem__label">
+        Payment links
+        &nbsp;<svg
+  class="
+    RefreshedHoverArrow
+    RefreshedNavItem__arrow
+  "
+  width="10"
+  height="8"
+  viewBox="0 0 10 8"
+  aria-hidden="true"
+>
+<path d="M9.28027 3.4375L9.75195 3.91309L9.28027 4.3877L5.87012 7.8252L4.91113 6.87402L7.18066 4.58691H0V3.2373H7.18066L4.91113 0.951172L5.87012 0L9.28027 3.4375Z" fill="currentColor" />
+</svg>
+      </span>
+      
+        <p class="RefreshedNavItem__body">
+          No-code payments
         </p>
       
     </div>
@@ -5437,6 +5353,48 @@ window.onunhandledrejection = function(evt) { __capturedErrors.push(evt.reason);
 >
   <a
     class="RefreshedNavItem__link"
+    href="/payments/payment-methods"
+    data-js-controller='AnalyticsButton'
+    data-analytics-category='Navigation'
+    data-analytics-action='Clicked'
+    data-analytics-label='global_nav__products__payment_methods'
+    
+    tabindex="-1"
+    data-testid="header-products-global-payments-payment-methods-nav-item"
+  >
+    <div class="RefreshedNavItem__content">
+      <span class="RefreshedNavItem__label">
+        Payment methods
+        &nbsp;<svg
+  class="
+    RefreshedHoverArrow
+    RefreshedNavItem__arrow
+  "
+  width="10"
+  height="8"
+  viewBox="0 0 10 8"
+  aria-hidden="true"
+>
+<path d="M9.28027 3.4375L9.75195 3.91309L9.28027 4.3877L5.87012 7.8252L4.91113 6.87402L7.18066 4.58691H0V3.2373H7.18066L4.91113 0.951172L5.87012 0L9.28027 3.4375Z" fill="currentColor" />
+</svg>
+      </span>
+      
+        <p class="RefreshedNavItem__body">
+          Access to 125+
+        </p>
+      
+    </div>
+  </a>
+</li>
+              
+                <li
+  class="
+    RefreshedNavItem
+    
+  "
+>
+  <a
+    class="RefreshedNavItem__link"
     href="/financial-connections"
     data-js-controller='AnalyticsButton'
     data-analytics-category='Navigation'
@@ -5465,6 +5423,48 @@ window.onunhandledrejection = function(evt) { __capturedErrors.push(evt.reason);
       
         <p class="RefreshedNavItem__body">
           Linked financial account data
+        </p>
+      
+    </div>
+  </a>
+</li>
+              
+                <li
+  class="
+    RefreshedNavItem
+    
+  "
+>
+  <a
+    class="RefreshedNavItem__link"
+    href="/authorization-boost"
+    data-js-controller='AnalyticsButton'
+    data-analytics-category='Navigation'
+    data-analytics-action='Clicked'
+    data-analytics-label='global_nav__products__authorization_boost'
+    
+    tabindex="-1"
+    data-testid="header-products-global-payments-authorization-nav-item"
+  >
+    <div class="RefreshedNavItem__content">
+      <span class="RefreshedNavItem__label">
+        Authorization Boost
+        &nbsp;<svg
+  class="
+    RefreshedHoverArrow
+    RefreshedNavItem__arrow
+  "
+  width="10"
+  height="8"
+  viewBox="0 0 10 8"
+  aria-hidden="true"
+>
+<path d="M9.28027 3.4375L9.75195 3.91309L9.28027 4.3877L5.87012 7.8252L4.91113 6.87402L7.18066 4.58691H0V3.2373H7.18066L4.91113 0.951172L5.87012 0L9.28027 3.4375Z" fill="currentColor" />
+</svg>
+      </span>
+      
+        <p class="RefreshedNavItem__body">
+          Acceptance optimizations
         </p>
       
     </div>
@@ -9079,20 +9079,20 @@ window.onunhandledrejection = function(evt) { __capturedErrors.push(evt.reason);
     Link
     BlogCategoryLink
   "
-  href="/blog/product"
+  href="/blog/industry"
   
   
   
   data-js-controller='AnalyticsButton'
   data-analytics-category='Navigation'
   data-analytics-action='Clicked'
-  data-analytics-label='give_your_agents__category__product'
+  data-analytics-label='custom_software_specialized__category__industry'
   
   
   
   
   
->Product</a></h2>
+>Industry</a></h2>
 
   <h1
   class="
@@ -9109,7 +9109,7 @@ window.onunhandledrejection = function(evt) { __capturedErrors.push(evt.reason);
     Link
     BlogIndexPost__titleLink
   "
-  href="https://stripe.com/blog/give-your-agents-controlled-access-to-analyze-your-data-and-move-funds"
+  href="https://stripe.com/blog/custom-software-specialized-workflows-and-other-new-growth-paths-from-saas-platform-summit"
   
   
   
@@ -9122,11 +9122,11 @@ window.onunhandledrejection = function(evt) { __capturedErrors.push(evt.reason);
   
   
   
->Give your agents controlled access to analyze your data and move funds</a></h1>
+>Custom software, specialized workflows, and other new growth paths from SaaS Platform Summit</a></h1>
 
   <time
   class="BlogPostDate BlogIndexPost__date"
-  datetime="2026-11-19T00:00-08:00"
+  datetime="2026-11-23T00:00-08:00"
 >
   
   <a
@@ -9134,20 +9134,20 @@ window.onunhandledrejection = function(evt) { __capturedErrors.push(evt.reason);
     Link
     BlogPostDate__link
   "
-  href="https://stripe.com/blog/give-your-agents-controlled-access-to-analyze-your-data-and-move-funds"
+  href="https://stripe.com/blog/custom-software-specialized-workflows-and-other-new-growth-paths-from-saas-platform-summit"
   
   
   
   data-js-controller='AnalyticsButton'
   data-analytics-category='Links'
   data-analytics-action='Clicked'
-  data-analytics-label='give_your_agents__date'
+  data-analytics-label='custom_software_specialized__date'
   
   
   
   
   
->November 19, 2026</a>
+>November 23, 2026</a>
 </time>
 
   <div class="BlogIndexPost__authorList">
@@ -9161,7 +9161,7 @@ window.onunhandledrejection = function(evt) { __capturedErrors.push(evt.reason);
   "
 >
   <a
-    href="https://twitter.com/MeredithNeyrand"
+    href="https://www.linkedin.com/in/aakash-sahney-94017114/?originalSubdomain=ca"
     target="_blank"
     aria-hidden="true"
     tabindex="-1"
@@ -9172,16 +9172,16 @@ window.onunhandledrejection = function(evt) { __capturedErrors.push(evt.reason);
       width="48"
       height="48"
       loading="lazy"
-      src="https://images.stripeassets.com/fzn2n1nzq965/3ZjhCUTl7Vo2Er2qne5Wy1/41a020926aa7026be3c0adebd80b4063/mn.jpg.png?w=96&h=96"
+      src="https://images.stripeassets.com/fzn2n1nzq965/p0cKJihswqSLVGVOlpoTq/650bc8f54e6d74b8964d90b3e1590a51/asahney.jpg.png?w=96&h=96"
     >
   </a>
   <figcaption class="BlogAuthor__caption">
     <a
       class="BlogAuthor__link"
-      href="https://twitter.com/MeredithNeyrand"
+      href="https://www.linkedin.com/in/aakash-sahney-94017114/?originalSubdomain=ca"
       target="_blank"
-    >Meredith Neyrand</a>
-    <span class="BlogAuthor__role">Product Manager, Stripe Treasury</span>
+    >Aakash Sahney</a>
+    <span class="BlogAuthor__role">Business Lead, Accounts and Connect Product</span>
   </figcaption>
 </figure>
   </div>
@@ -9213,7 +9213,7 @@ window.onunhandledrejection = function(evt) { __capturedErrors.push(evt.reason);
     >
       
         <source
-          srcset="https://images.stripeassets.com/fzn2n1nzq965/10A3T8HQCDd7rLV6grrGb1/b0d613db23d292c18597f389b7ec44cd/index-image.png?w=1080&q=80&fm=webp"
+          srcset="https://images.stripeassets.com/fzn2n1nzq965/2VQwjZZHl48BCHyfxZB5XQ/8437782cb9d02f2a69bad2801b05f81e/Option_2_Index.jpg?w=1080&q=80&fm=webp"
           type="image/webp"
         >
       
@@ -9222,14 +9222,14 @@ window.onunhandledrejection = function(evt) { __capturedErrors.push(evt.reason);
 
       <img
         class="BlogImageCard__image"
-        alt="Blog &gt; Give your agents controlled access to analyze your data and move funds &gt; Index image"
+        alt="Blog &gt; Custom software, specialized workflows, and other new growth paths from SaaS Platform Summit &gt; Index image"
         src="
         
-          https://images.stripeassets.com/fzn2n1nzq965/10A3T8HQCDd7rLV6grrGb1/b0d613db23d292c18597f389b7ec44cd/index-image.png?w=1080&q=80
+          https://images.stripeassets.com/fzn2n1nzq965/2VQwjZZHl48BCHyfxZB5XQ/8437782cb9d02f2a69bad2801b05f81e/Option_2_Index.jpg?w=1080&q=80
         
       "
-        width="1320"
-        height="1320"
+        width="1250"
+        height="1250"
         loading="auto"
       >
     </picture>
@@ -9237,7 +9237,7 @@ window.onunhandledrejection = function(evt) { __capturedErrors.push(evt.reason);
   
 
   <div class="BlogIndexPost__body">
-    <p>Stripe Treasury now lets agents transfer funds, convert currencies, and pay vendors within limits you set. Give agents the access they need to help run your business, with customizable controls and human approvals.</p>
+    <p>SaaS platforms have long built for specific verticals. Now AI makes it practical to build for one merchant. At Stripe’s SaaS Platform Summit, founders and operators shared how custom software and embedded finance can open new revenue streams.</p>
   </div>
 
   <a
@@ -9245,7 +9245,7 @@ window.onunhandledrejection = function(evt) { __capturedErrors.push(evt.reason);
     Link
     BlogIndexPost__readMoreLink
   "
-  href="https://stripe.com/blog/give-your-agents-controlled-access-to-analyze-your-data-and-move-funds"
+  href="https://stripe.com/blog/custom-software-specialized-workflows-and-other-new-growth-paths-from-saas-platform-summit"
   
   
   
@@ -9477,6 +9477,229 @@ window.onunhandledrejection = function(evt) { __capturedErrors.push(evt.reason);
           
             <div class="BlogIndexGridSection__layout">
     <article
+  class="
+    BlogIndexPost
+    BlogIndexPost--variantNormal
+    BlogIndexPost--hasFigure
+    
+  "
+>
+  <h2
+  class="
+    CopyTitle
+    CopyTitle--variantDetail
+    
+    
+    
+    BlogIndexPost__category
+  "
+  
+><a
+  class="
+    Link
+    BlogCategoryLink
+  "
+  href="/blog/product"
+  
+  
+  
+  data-js-controller='AnalyticsButton'
+  data-analytics-category='Navigation'
+  data-analytics-action='Clicked'
+  data-analytics-label='give_your_agents__category__product'
+  
+  
+  
+  
+  
+>Product</a></h2>
+
+  <h1
+  class="
+    CopyTitle
+    CopyTitle--variantSection
+    
+    
+    
+    BlogIndexPost__title
+  "
+  
+><a
+  class="
+    Link
+    BlogIndexPost__titleLink
+  "
+  href="https://stripe.com/blog/give-your-agents-controlled-access-to-analyze-your-data-and-move-funds"
+  
+  
+  
+  data-js-controller='AnalyticsButton'
+  data-analytics-category='Links'
+  data-analytics-action='Clicked'
+  data-analytics-label=''
+  
+  
+  
+  
+  
+>Give your agents controlled access to analyze your data and move funds</a></h1>
+
+  <time
+  class="BlogPostDate BlogIndexPost__date"
+  datetime="2026-11-19T00:00-08:00"
+>
+  
+  <a
+  class="
+    Link
+    BlogPostDate__link
+  "
+  href="https://stripe.com/blog/give-your-agents-controlled-access-to-analyze-your-data-and-move-funds"
+  
+  
+  
+  data-js-controller='AnalyticsButton'
+  data-analytics-category='Links'
+  data-analytics-action='Clicked'
+  data-analytics-label='give_your_agents__date'
+  
+  
+  
+  
+  
+>November 19, 2026</a>
+</time>
+
+  <div class="BlogIndexPost__authorList">
+    <figure
+  class="
+    BlogAuthor
+    BlogAuthor--hasAvatarBorder
+    theme--White
+    flavor--Slate
+    accent--Slate
+  "
+>
+  <a
+    href="https://twitter.com/MeredithNeyrand"
+    target="_blank"
+    aria-hidden="true"
+    tabindex="-1"
+  >
+    <img
+      class="BlogAuthor__avatar"
+      alt=""
+      width="48"
+      height="48"
+      loading="lazy"
+      src="https://images.stripeassets.com/fzn2n1nzq965/3ZjhCUTl7Vo2Er2qne5Wy1/41a020926aa7026be3c0adebd80b4063/mn.jpg.png?w=96&h=96"
+    >
+  </a>
+  <figcaption class="BlogAuthor__caption">
+    <a
+      class="BlogAuthor__link"
+      href="https://twitter.com/MeredithNeyrand"
+      target="_blank"
+    >Meredith Neyrand</a>
+    <span class="BlogAuthor__role">Product Manager, Stripe Treasury</span>
+  </figcaption>
+</figure>
+  </div>
+
+  
+    <figure
+  class="
+    Card
+    
+    
+    
+    
+    
+    
+    
+    BlogImageCard
+    
+    BlogIndexPost__figure
+  "
+  
+  
+  
+  
+  
+  
+>
+  <picture
+      class="BlogImageCard__picture"
+    >
+      
+        <source
+          srcset="https://images.stripeassets.com/fzn2n1nzq965/10A3T8HQCDd7rLV6grrGb1/b0d613db23d292c18597f389b7ec44cd/index-image.png?w=1080&q=80&fm=webp"
+          type="image/webp"
+        >
+      
+
+      
+
+      <img
+        class="BlogImageCard__image"
+        alt="Blog &gt; Give your agents controlled access to analyze your data and move funds &gt; Index image"
+        src="
+        
+          https://images.stripeassets.com/fzn2n1nzq965/10A3T8HQCDd7rLV6grrGb1/b0d613db23d292c18597f389b7ec44cd/index-image.png?w=1080&q=80
+        
+      "
+        width="1320"
+        height="1320"
+        loading="lazy"
+      >
+    </picture>
+</figure>
+  
+
+  <div class="BlogIndexPost__body">
+    <p>Stripe Treasury now lets agents transfer funds, convert currencies, and pay vendors within limits you set. Give agents the access they need to help run your business, with customizable controls and human approvals.</p>
+  </div>
+
+  <a
+  class="
+    Link
+    BlogIndexPost__readMoreLink
+  "
+  href="https://stripe.com/blog/give-your-agents-controlled-access-to-analyze-your-data-and-move-funds"
+  
+  
+  
+  data-js-controller='AnalyticsButton'
+  data-analytics-category='Links'
+  data-analytics-action='Clicked'
+  data-analytics-label=''
+  
+  
+  
+  
+  
+>Read more<span class="nobr">&nbsp;<svg
+    class="
+      HoverArrow
+      
+      
+    "
+    width="10"
+    height="10"
+    viewBox="0 0 10 10"
+    aria-hidden="true"
+  >
+    <g fill-rule="evenodd">
+      
+        <path class="HoverArrow__linePath" d="M0 5h7" />
+        <path class="HoverArrow__tipPath" d="M1 1l4 4-4 4" />
+      
+    </g>
+  </svg>
+</span></a>
+</article>
+        
+          <article
   class="
     BlogIndexPost
     BlogIndexPost--variantNormal
@@ -9923,229 +10146,6 @@ window.onunhandledrejection = function(evt) { __capturedErrors.push(evt.reason);
     BlogIndexPost__readMoreLink
   "
   href="https://stripe.com/blog/stripe-on-stripe-what-we-learned-moving-1b-in-vendor-payments-to-global-payouts"
-  
-  
-  
-  data-js-controller='AnalyticsButton'
-  data-analytics-category='Links'
-  data-analytics-action='Clicked'
-  data-analytics-label=''
-  
-  
-  
-  
-  
->Read more<span class="nobr">&nbsp;<svg
-    class="
-      HoverArrow
-      
-      
-    "
-    width="10"
-    height="10"
-    viewBox="0 0 10 10"
-    aria-hidden="true"
-  >
-    <g fill-rule="evenodd">
-      
-        <path class="HoverArrow__linePath" d="M0 5h7" />
-        <path class="HoverArrow__tipPath" d="M1 1l4 4-4 4" />
-      
-    </g>
-  </svg>
-</span></a>
-</article>
-        
-          <article
-  class="
-    BlogIndexPost
-    BlogIndexPost--variantNormal
-    BlogIndexPost--hasFigure
-    
-  "
->
-  <h2
-  class="
-    CopyTitle
-    CopyTitle--variantDetail
-    
-    
-    
-    BlogIndexPost__category
-  "
-  
-><a
-  class="
-    Link
-    BlogCategoryLink
-  "
-  href="/blog/industry"
-  
-  
-  
-  data-js-controller='AnalyticsButton'
-  data-analytics-category='Navigation'
-  data-analytics-action='Clicked'
-  data-analytics-label='how_the_fastest__category__industry'
-  
-  
-  
-  
-  
->Industry</a></h2>
-
-  <h1
-  class="
-    CopyTitle
-    CopyTitle--variantSection
-    
-    
-    
-    BlogIndexPost__title
-  "
-  
-><a
-  class="
-    Link
-    BlogIndexPost__titleLink
-  "
-  href="https://stripe.com/blog/how-the-fastest-growing-enterprises-on-stripe-scale-globally"
-  
-  
-  
-  data-js-controller='AnalyticsButton'
-  data-analytics-category='Links'
-  data-analytics-action='Clicked'
-  data-analytics-label=''
-  
-  
-  
-  
-  
->How the fastest-growing enterprises on Stripe scale globally</a></h1>
-
-  <time
-  class="BlogPostDate BlogIndexPost__date"
-  datetime="2026-10-27T00:00-07:00"
->
-  
-  <a
-  class="
-    Link
-    BlogPostDate__link
-  "
-  href="https://stripe.com/blog/how-the-fastest-growing-enterprises-on-stripe-scale-globally"
-  
-  
-  
-  data-js-controller='AnalyticsButton'
-  data-analytics-category='Links'
-  data-analytics-action='Clicked'
-  data-analytics-label='how_the_fastest__date'
-  
-  
-  
-  
-  
->October 27, 2026</a>
-</time>
-
-  <div class="BlogIndexPost__authorList">
-    <figure
-  class="
-    BlogAuthor
-    BlogAuthor--hasAvatarBorder
-    theme--White
-    flavor--Slate
-    accent--Slate
-  "
->
-  <a
-    href="https://www.linkedin.com/in/franjryan/?isSelfProfile=false"
-    target="_blank"
-    aria-hidden="true"
-    tabindex="-1"
-  >
-    <img
-      class="BlogAuthor__avatar"
-      alt=""
-      width="48"
-      height="48"
-      loading="lazy"
-      src="https://images.stripeassets.com/fzn2n1nzq965/01uU28OhoOmoAqtUuJAhMz/d52294e97ddefcf965abe93807ab82f8/1761738591025.jpg?w=96&h=96"
-    >
-  </a>
-  <figcaption class="BlogAuthor__caption">
-    <a
-      class="BlogAuthor__link"
-      href="https://www.linkedin.com/in/franjryan/?isSelfProfile=false"
-      target="_blank"
-    >Fran Ryan</a>
-    <span class="BlogAuthor__role">Chief Business Officer </span>
-  </figcaption>
-</figure>
-  </div>
-
-  
-    <figure
-  class="
-    Card
-    
-    
-    
-    
-    
-    
-    
-    BlogImageCard
-    
-    BlogIndexPost__figure
-  "
-  
-  
-  
-  
-  
-  
->
-  <picture
-      class="BlogImageCard__picture"
-    >
-      
-        <source
-          srcset="https://images.stripeassets.com/fzn2n1nzq965/21c4x9WtPapHdlzus7DrLH/44290482640b8f21eafc45f3857210b1/1250x1250.png?w=1080&q=80&fm=webp"
-          type="image/webp"
-        >
-      
-
-      
-
-      <img
-        class="BlogImageCard__image"
-        alt="blog &gt; fastest-growing ents &gt; index"
-        src="
-        
-          https://images.stripeassets.com/fzn2n1nzq965/21c4x9WtPapHdlzus7DrLH/44290482640b8f21eafc45f3857210b1/1250x1250.png?w=1080&q=80
-        
-      "
-        width="1250"
-        height="1250"
-        loading="lazy"
-      >
-    </picture>
-</figure>
-  
-
-  <div class="BlogIndexPost__body">
-    <p>Despite slower global economic growth and greater geopolitical fragmentation, the fastest-growing enterprises continue to look beyond their home markets and are investing in tools and workflows that make expansion faster and more repeatable.</p>
-  </div>
-
-  <a
-  class="
-    Link
-    BlogIndexPost__readMoreLink
-  "
-  href="https://stripe.com/blog/how-the-fastest-growing-enterprises-on-stripe-scale-globally"
   
   
   
@@ -11012,6 +11012,229 @@ window.onunhandledrejection = function(evt) { __capturedErrors.push(evt.reason);
   data-js-controller='AnalyticsButton'
   data-analytics-category='Navigation'
   data-analytics-action='Clicked'
+  data-analytics-label='how_the_fastest__category__industry'
+  
+  
+  
+  
+  
+>Industry</a></h2>
+
+  <h1
+  class="
+    CopyTitle
+    CopyTitle--variantSection
+    
+    
+    
+    BlogIndexPost__title
+  "
+  
+><a
+  class="
+    Link
+    BlogIndexPost__titleLink
+  "
+  href="https://stripe.com/blog/how-the-fastest-growing-enterprises-on-stripe-scale-globally"
+  
+  
+  
+  data-js-controller='AnalyticsButton'
+  data-analytics-category='Links'
+  data-analytics-action='Clicked'
+  data-analytics-label=''
+  
+  
+  
+  
+  
+>How the fastest-growing enterprises on Stripe scale globally</a></h1>
+
+  <time
+  class="BlogPostDate BlogIndexPost__date"
+  datetime="2026-10-27T00:00-07:00"
+>
+  
+  <a
+  class="
+    Link
+    BlogPostDate__link
+  "
+  href="https://stripe.com/blog/how-the-fastest-growing-enterprises-on-stripe-scale-globally"
+  
+  
+  
+  data-js-controller='AnalyticsButton'
+  data-analytics-category='Links'
+  data-analytics-action='Clicked'
+  data-analytics-label='how_the_fastest__date'
+  
+  
+  
+  
+  
+>October 27, 2026</a>
+</time>
+
+  <div class="BlogIndexPost__authorList">
+    <figure
+  class="
+    BlogAuthor
+    BlogAuthor--hasAvatarBorder
+    theme--White
+    flavor--Slate
+    accent--Slate
+  "
+>
+  <a
+    href="https://www.linkedin.com/in/franjryan/?isSelfProfile=false"
+    target="_blank"
+    aria-hidden="true"
+    tabindex="-1"
+  >
+    <img
+      class="BlogAuthor__avatar"
+      alt=""
+      width="48"
+      height="48"
+      loading="lazy"
+      src="https://images.stripeassets.com/fzn2n1nzq965/01uU28OhoOmoAqtUuJAhMz/d52294e97ddefcf965abe93807ab82f8/1761738591025.jpg?w=96&h=96"
+    >
+  </a>
+  <figcaption class="BlogAuthor__caption">
+    <a
+      class="BlogAuthor__link"
+      href="https://www.linkedin.com/in/franjryan/?isSelfProfile=false"
+      target="_blank"
+    >Fran Ryan</a>
+    <span class="BlogAuthor__role">Chief Business Officer </span>
+  </figcaption>
+</figure>
+  </div>
+
+  
+    <figure
+  class="
+    Card
+    
+    
+    
+    
+    
+    
+    
+    BlogImageCard
+    
+    BlogIndexPost__figure
+  "
+  
+  
+  
+  
+  
+  
+>
+  <picture
+      class="BlogImageCard__picture"
+    >
+      
+        <source
+          srcset="https://images.stripeassets.com/fzn2n1nzq965/21c4x9WtPapHdlzus7DrLH/44290482640b8f21eafc45f3857210b1/1250x1250.png?w=1080&q=80&fm=webp"
+          type="image/webp"
+        >
+      
+
+      
+
+      <img
+        class="BlogImageCard__image"
+        alt="blog &gt; fastest-growing ents &gt; index"
+        src="
+        
+          https://images.stripeassets.com/fzn2n1nzq965/21c4x9WtPapHdlzus7DrLH/44290482640b8f21eafc45f3857210b1/1250x1250.png?w=1080&q=80
+        
+      "
+        width="1250"
+        height="1250"
+        loading="lazy"
+      >
+    </picture>
+</figure>
+  
+
+  <div class="BlogIndexPost__body">
+    <p>Despite slower global economic growth and greater geopolitical fragmentation, the fastest-growing enterprises continue to look beyond their home markets and are investing in tools and workflows that make expansion faster and more repeatable.</p>
+  </div>
+
+  <a
+  class="
+    Link
+    BlogIndexPost__readMoreLink
+  "
+  href="https://stripe.com/blog/how-the-fastest-growing-enterprises-on-stripe-scale-globally"
+  
+  
+  
+  data-js-controller='AnalyticsButton'
+  data-analytics-category='Links'
+  data-analytics-action='Clicked'
+  data-analytics-label=''
+  
+  
+  
+  
+  
+>Read more<span class="nobr">&nbsp;<svg
+    class="
+      HoverArrow
+      
+      
+    "
+    width="10"
+    height="10"
+    viewBox="0 0 10 10"
+    aria-hidden="true"
+  >
+    <g fill-rule="evenodd">
+      
+        <path class="HoverArrow__linePath" d="M0 5h7" />
+        <path class="HoverArrow__tipPath" d="M1 1l4 4-4 4" />
+      
+    </g>
+  </svg>
+</span></a>
+</article>
+        
+          <article
+  class="
+    BlogIndexPost
+    BlogIndexPost--variantNormal
+    BlogIndexPost--hasFigure
+    
+  "
+>
+  <h2
+  class="
+    CopyTitle
+    CopyTitle--variantDetail
+    
+    
+    
+    BlogIndexPost__category
+  "
+  
+><a
+  class="
+    Link
+    BlogCategoryLink
+  "
+  href="/blog/industry"
+  
+  
+  
+  data-js-controller='AnalyticsButton'
+  data-analytics-category='Navigation'
+  data-analytics-action='Clicked'
   data-analytics-label='trends_from_money20__category__industry'
   
   
@@ -11428,6 +11651,10 @@ window.onunhandledrejection = function(evt) { __capturedErrors.push(evt.reason);
 </span></a>
 </article>
         
+
+        
+
+        
           <article
   class="
     BlogIndexPost
@@ -11650,10 +11877,6 @@ window.onunhandledrejection = function(evt) { __capturedErrors.push(evt.reason);
   </svg>
 </span></a>
 </article>
-        
-
-        
-
         
           <article
   class="
@@ -12068,229 +12291,6 @@ window.onunhandledrejection = function(evt) { __capturedErrors.push(evt.reason);
     BlogIndexPost__readMoreLink
   "
   href="https://stripe.com/blog/economics-of-ai-monetization"
-  
-  
-  
-  data-js-controller='AnalyticsButton'
-  data-analytics-category='Links'
-  data-analytics-action='Clicked'
-  data-analytics-label=''
-  
-  
-  
-  
-  
->Read more<span class="nobr">&nbsp;<svg
-    class="
-      HoverArrow
-      
-      
-    "
-    width="10"
-    height="10"
-    viewBox="0 0 10 10"
-    aria-hidden="true"
-  >
-    <g fill-rule="evenodd">
-      
-        <path class="HoverArrow__linePath" d="M0 5h7" />
-        <path class="HoverArrow__tipPath" d="M1 1l4 4-4 4" />
-      
-    </g>
-  </svg>
-</span></a>
-</article>
-        
-          <article
-  class="
-    BlogIndexPost
-    BlogIndexPost--variantNormal
-    BlogIndexPost--hasFigure
-    
-  "
->
-  <h2
-  class="
-    CopyTitle
-    CopyTitle--variantDetail
-    
-    
-    
-    BlogIndexPost__category
-  "
-  
-><a
-  class="
-    Link
-    BlogCategoryLink
-  "
-  href="/blog/product"
-  
-  
-  
-  data-js-controller='AnalyticsButton'
-  data-analytics-category='Navigation'
-  data-analytics-action='Clicked'
-  data-analytics-label='why_i_tried__category__product'
-  
-  
-  
-  
-  
->Product</a></h2>
-
-  <h1
-  class="
-    CopyTitle
-    CopyTitle--variantSection
-    
-    
-    
-    BlogIndexPost__title
-  "
-  
-><a
-  class="
-    Link
-    BlogIndexPost__titleLink
-  "
-  href="https://stripe.com/blog/where-pricing-is-headed"
-  
-  
-  
-  data-js-controller='AnalyticsButton'
-  data-analytics-category='Links'
-  data-analytics-action='Clicked'
-  data-analytics-label=''
-  
-  
-  
-  
-  
->Why I tried to kill token billing (and why we kept it)</a></h1>
-
-  <time
-  class="BlogPostDate BlogIndexPost__date"
-  datetime="2026-10-01T00:00-07:00"
->
-  
-  <a
-  class="
-    Link
-    BlogPostDate__link
-  "
-  href="https://stripe.com/blog/where-pricing-is-headed"
-  
-  
-  
-  data-js-controller='AnalyticsButton'
-  data-analytics-category='Links'
-  data-analytics-action='Clicked'
-  data-analytics-label='why_i_tried__date'
-  
-  
-  
-  
-  
->October 1, 2026</a>
-</time>
-
-  <div class="BlogIndexPost__authorList">
-    <figure
-  class="
-    BlogAuthor
-    BlogAuthor--hasAvatarBorder
-    theme--White
-    flavor--Slate
-    accent--Slate
-  "
->
-  <a
-    href="https://www.linkedin.com/in/scott-woody-21677121/"
-    target="_blank"
-    aria-hidden="true"
-    tabindex="-1"
-  >
-    <img
-      class="BlogAuthor__avatar"
-      alt=""
-      width="48"
-      height="48"
-      loading="lazy"
-      src="https://images.stripeassets.com/fzn2n1nzq965/436XYllFLTRsAOxMVZeVba/37123130c665701824521ec8d41f4cec/scott_woody_headshot_b_w_and_cropped.png?w=96&h=96"
-    >
-  </a>
-  <figcaption class="BlogAuthor__caption">
-    <a
-      class="BlogAuthor__link"
-      href="https://www.linkedin.com/in/scott-woody-21677121/"
-      target="_blank"
-    >Scott Woody</a>
-    <span class="BlogAuthor__role">CEO and Founder, Metronome</span>
-  </figcaption>
-</figure>
-  </div>
-
-  
-    <figure
-  class="
-    Card
-    
-    
-    
-    
-    
-    
-    
-    BlogImageCard
-    
-    BlogIndexPost__figure
-  "
-  
-  
-  
-  
-  
-  
->
-  <picture
-      class="BlogImageCard__picture"
-    >
-      
-        <source
-          srcset="https://images.stripeassets.com/fzn2n1nzq965/429O97zRn17cvoY9EQIuoO/17adb35450f60d6ddd613c04cca873f4/1250x1250.jpg?w=1080&q=80&fm=webp"
-          type="image/webp"
-        >
-      
-
-      
-
-      <img
-        class="BlogImageCard__image"
-        alt="Blog &gt; Where pricing is headed &gt; Index image"
-        src="
-        
-          https://images.stripeassets.com/fzn2n1nzq965/429O97zRn17cvoY9EQIuoO/17adb35450f60d6ddd613c04cca873f4/1250x1250.jpg?w=1080&q=80
-        
-      "
-        width="1250"
-        height="1250"
-        loading="lazy"
-      >
-    </picture>
-</figure>
-  
-
-  <div class="BlogIndexPost__body">
-    <p>Token billing is useful infrastructure, but usually a bad customer-facing pricing model. Your invoice should define the value your product delivers, not break down what it cost you to create it.</p>
-  </div>
-
-  <a
-  class="
-    Link
-    BlogIndexPost__readMoreLink
-  "
-  href="https://stripe.com/blog/where-pricing-is-headed"
   
   
   
@@ -16270,6 +16270,229 @@ window.onunhandledrejection = function(evt) { __capturedErrors.push(evt.reason);
   data-js-controller='AnalyticsButton'
   data-analytics-category='Navigation'
   data-analytics-action='Clicked'
+  data-analytics-label='give_your_agents__category__product'
+  
+  
+  
+  
+  
+>Product</a></h2>
+
+  <h1
+  class="
+    CopyTitle
+    CopyTitle--variantSection
+    
+    
+    
+    BlogIndexPost__title
+  "
+  
+><a
+  class="
+    Link
+    BlogIndexPost__titleLink
+  "
+  href="https://stripe.com/blog/give-your-agents-controlled-access-to-analyze-your-data-and-move-funds"
+  
+  
+  
+  data-js-controller='AnalyticsButton'
+  data-analytics-category='Links'
+  data-analytics-action='Clicked'
+  data-analytics-label=''
+  
+  
+  
+  
+  
+>Give your agents controlled access to analyze your data and move funds</a></h1>
+
+  <time
+  class="BlogPostDate BlogIndexPost__date"
+  datetime="2026-11-19T00:00-08:00"
+>
+  
+  <a
+  class="
+    Link
+    BlogPostDate__link
+  "
+  href="https://stripe.com/blog/give-your-agents-controlled-access-to-analyze-your-data-and-move-funds"
+  
+  
+  
+  data-js-controller='AnalyticsButton'
+  data-analytics-category='Links'
+  data-analytics-action='Clicked'
+  data-analytics-label='give_your_agents__date'
+  
+  
+  
+  
+  
+>November 19, 2026</a>
+</time>
+
+  <div class="BlogIndexPost__authorList">
+    <figure
+  class="
+    BlogAuthor
+    BlogAuthor--hasAvatarBorder
+    theme--White
+    flavor--Slate
+    accent--Slate
+  "
+>
+  <a
+    href="https://twitter.com/MeredithNeyrand"
+    target="_blank"
+    aria-hidden="true"
+    tabindex="-1"
+  >
+    <img
+      class="BlogAuthor__avatar"
+      alt=""
+      width="48"
+      height="48"
+      loading="lazy"
+      src="https://images.stripeassets.com/fzn2n1nzq965/3ZjhCUTl7Vo2Er2qne5Wy1/41a020926aa7026be3c0adebd80b4063/mn.jpg.png?w=96&h=96"
+    >
+  </a>
+  <figcaption class="BlogAuthor__caption">
+    <a
+      class="BlogAuthor__link"
+      href="https://twitter.com/MeredithNeyrand"
+      target="_blank"
+    >Meredith Neyrand</a>
+    <span class="BlogAuthor__role">Product Manager, Stripe Treasury</span>
+  </figcaption>
+</figure>
+  </div>
+
+  
+    <figure
+  class="
+    Card
+    
+    
+    
+    
+    
+    
+    
+    BlogImageCard
+    
+    BlogIndexPost__figure
+  "
+  
+  
+  
+  
+  
+  
+>
+  <picture
+      class="BlogImageCard__picture"
+    >
+      
+        <source
+          srcset="https://images.stripeassets.com/fzn2n1nzq965/10A3T8HQCDd7rLV6grrGb1/b0d613db23d292c18597f389b7ec44cd/index-image.png?w=1080&q=80&fm=webp"
+          type="image/webp"
+        >
+      
+
+      
+
+      <img
+        class="BlogImageCard__image"
+        alt="Blog &gt; Give your agents controlled access to analyze your data and move funds &gt; Index image"
+        src="
+        
+          https://images.stripeassets.com/fzn2n1nzq965/10A3T8HQCDd7rLV6grrGb1/b0d613db23d292c18597f389b7ec44cd/index-image.png?w=1080&q=80
+        
+      "
+        width="1320"
+        height="1320"
+        loading="lazy"
+      >
+    </picture>
+</figure>
+  
+
+  <div class="BlogIndexPost__body">
+    <p>Stripe Treasury now lets agents transfer funds, convert currencies, and pay vendors within limits you set. Give agents the access they need to help run your business, with customizable controls and human approvals.</p>
+  </div>
+
+  <a
+  class="
+    Link
+    BlogIndexPost__readMoreLink
+  "
+  href="https://stripe.com/blog/give-your-agents-controlled-access-to-analyze-your-data-and-move-funds"
+  
+  
+  
+  data-js-controller='AnalyticsButton'
+  data-analytics-category='Links'
+  data-analytics-action='Clicked'
+  data-analytics-label=''
+  
+  
+  
+  
+  
+>Read more<span class="nobr">&nbsp;<svg
+    class="
+      HoverArrow
+      
+      
+    "
+    width="10"
+    height="10"
+    viewBox="0 0 10 10"
+    aria-hidden="true"
+  >
+    <g fill-rule="evenodd">
+      
+        <path class="HoverArrow__linePath" d="M0 5h7" />
+        <path class="HoverArrow__tipPath" d="M1 1l4 4-4 4" />
+      
+    </g>
+  </svg>
+</span></a>
+</article>
+          
+            <article
+  class="
+    BlogIndexPost
+    BlogIndexPost--variantNormal
+    BlogIndexPost--hasFigure
+    
+  "
+>
+  <h2
+  class="
+    CopyTitle
+    CopyTitle--variantDetail
+    
+    
+    
+    BlogIndexPost__category
+  "
+  
+><a
+  class="
+    Link
+    BlogCategoryLink
+  "
+  href="/blog/product"
+  
+  
+  
+  data-js-controller='AnalyticsButton'
+  data-analytics-category='Navigation'
+  data-analytics-action='Clicked'
   data-analytics-label='analyze_your_stripe__category__product'
   
   
@@ -17133,229 +17356,6 @@ window.onunhandledrejection = function(evt) { __capturedErrors.push(evt.reason);
     BlogIndexPost__readMoreLink
   "
   href="https://stripe.com/blog/real-time-stripe-data-postgres"
-  
-  
-  
-  data-js-controller='AnalyticsButton'
-  data-analytics-category='Links'
-  data-analytics-action='Clicked'
-  data-analytics-label=''
-  
-  
-  
-  
-  
->Read more<span class="nobr">&nbsp;<svg
-    class="
-      HoverArrow
-      
-      
-    "
-    width="10"
-    height="10"
-    viewBox="0 0 10 10"
-    aria-hidden="true"
-  >
-    <g fill-rule="evenodd">
-      
-        <path class="HoverArrow__linePath" d="M0 5h7" />
-        <path class="HoverArrow__tipPath" d="M1 1l4 4-4 4" />
-      
-    </g>
-  </svg>
-</span></a>
-</article>
-          
-            <article
-  class="
-    BlogIndexPost
-    BlogIndexPost--variantNormal
-    BlogIndexPost--hasFigure
-    
-  "
->
-  <h2
-  class="
-    CopyTitle
-    CopyTitle--variantDetail
-    
-    
-    
-    BlogIndexPost__category
-  "
-  
-><a
-  class="
-    Link
-    BlogCategoryLink
-  "
-  href="/blog/product"
-  
-  
-  
-  data-js-controller='AnalyticsButton'
-  data-analytics-category='Navigation'
-  data-analytics-action='Clicked'
-  data-analytics-label='why_i_tried__category__product'
-  
-  
-  
-  
-  
->Product</a></h2>
-
-  <h1
-  class="
-    CopyTitle
-    CopyTitle--variantSection
-    
-    
-    
-    BlogIndexPost__title
-  "
-  
-><a
-  class="
-    Link
-    BlogIndexPost__titleLink
-  "
-  href="https://stripe.com/blog/where-pricing-is-headed"
-  
-  
-  
-  data-js-controller='AnalyticsButton'
-  data-analytics-category='Links'
-  data-analytics-action='Clicked'
-  data-analytics-label=''
-  
-  
-  
-  
-  
->Why I tried to kill token billing (and why we kept it)</a></h1>
-
-  <time
-  class="BlogPostDate BlogIndexPost__date"
-  datetime="2026-10-01T00:00-07:00"
->
-  
-  <a
-  class="
-    Link
-    BlogPostDate__link
-  "
-  href="https://stripe.com/blog/where-pricing-is-headed"
-  
-  
-  
-  data-js-controller='AnalyticsButton'
-  data-analytics-category='Links'
-  data-analytics-action='Clicked'
-  data-analytics-label='why_i_tried__date'
-  
-  
-  
-  
-  
->October 1, 2026</a>
-</time>
-
-  <div class="BlogIndexPost__authorList">
-    <figure
-  class="
-    BlogAuthor
-    BlogAuthor--hasAvatarBorder
-    theme--White
-    flavor--Slate
-    accent--Slate
-  "
->
-  <a
-    href="https://www.linkedin.com/in/scott-woody-21677121/"
-    target="_blank"
-    aria-hidden="true"
-    tabindex="-1"
-  >
-    <img
-      class="BlogAuthor__avatar"
-      alt=""
-      width="48"
-      height="48"
-      loading="lazy"
-      src="https://images.stripeassets.com/fzn2n1nzq965/436XYllFLTRsAOxMVZeVba/37123130c665701824521ec8d41f4cec/scott_woody_headshot_b_w_and_cropped.png?w=96&h=96"
-    >
-  </a>
-  <figcaption class="BlogAuthor__caption">
-    <a
-      class="BlogAuthor__link"
-      href="https://www.linkedin.com/in/scott-woody-21677121/"
-      target="_blank"
-    >Scott Woody</a>
-    <span class="BlogAuthor__role">CEO and Founder, Metronome</span>
-  </figcaption>
-</figure>
-  </div>
-
-  
-    <figure
-  class="
-    Card
-    
-    
-    
-    
-    
-    
-    
-    BlogImageCard
-    
-    BlogIndexPost__figure
-  "
-  
-  
-  
-  
-  
-  
->
-  <picture
-      class="BlogImageCard__picture"
-    >
-      
-        <source
-          srcset="https://images.stripeassets.com/fzn2n1nzq965/429O97zRn17cvoY9EQIuoO/17adb35450f60d6ddd613c04cca873f4/1250x1250.jpg?w=1080&q=80&fm=webp"
-          type="image/webp"
-        >
-      
-
-      
-
-      <img
-        class="BlogImageCard__image"
-        alt="Blog &gt; Where pricing is headed &gt; Index image"
-        src="
-        
-          https://images.stripeassets.com/fzn2n1nzq965/429O97zRn17cvoY9EQIuoO/17adb35450f60d6ddd613c04cca873f4/1250x1250.jpg?w=1080&q=80
-        
-      "
-        width="1250"
-        height="1250"
-        loading="lazy"
-      >
-    </picture>
-</figure>
-  
-
-  <div class="BlogIndexPost__body">
-    <p>Token billing is useful infrastructure, but usually a bad customer-facing pricing model. Your invoice should define the value your product delivers, not break down what it cost you to create it.</p>
-  </div>
-
-  <a
-  class="
-    Link
-    BlogIndexPost__readMoreLink
-  "
-  href="https://stripe.com/blog/where-pricing-is-headed"
   
   
   
@@ -21511,7 +21511,7 @@ window.onunhandledrejection = function(evt) { __capturedErrors.push(evt.reason);
     Link
     ListItem__label
   "
-  href="/payments/checkout"
+  href="/checkout"
   
   
   
@@ -21681,45 +21681,6 @@ window.onunhandledrejection = function(evt) { __capturedErrors.push(evt.reason);
   data-testid="footer-products-data-pipeline-list-item"
   
 >Data Pipeline</a>
-  
-
-  
-</li>
-          <li
-  class="
-    List__item
-    ListItem
-    
-    
-    
-  "
-  
-  
->
-  
-
-  
-    
-    
-    <a
-  class="
-    Link
-    ListItem__label
-  "
-  href="/payments/elements"
-  
-  
-  
-  data-js-controller='AnalyticsButton'
-  data-analytics-category='Links'
-  data-analytics-action='Clicked'
-  data-analytics-label='global_footer__elements'
-  
-  
-  
-  data-testid="footer-products-elements-list-item"
-  
->Elements</a>
   
 
   
@@ -21979,7 +21940,7 @@ window.onunhandledrejection = function(evt) { __capturedErrors.push(evt.reason);
     Link
     ListItem__label
   "
-  href="/payments/payment-links"
+  href="/checkout/payment-links"
   
   
   
@@ -25028,7 +24989,7 @@ window.onunhandledrejection = function(evt) { __capturedErrors.push(evt.reason);
   </div>
 </footer>
   
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"Stripe Blog: Online Payment Solutions Blog","url":"https://stripe.com/blog","mainEntity":{"@type":"ItemList","name":"Latest articles","itemListOrder":"http://schema.org/ItemListOrderDescending","numberOfItems":9,"itemListElement":[{"@type":"ListItem","position":1,"item":{"@type":"BlogPosting","headline":"Analyze your Stripe data directly with your agent ","url":"https://stripe.com/blog/analyze-your-stripe-data-directly-with-your-agent","author":[{"@type":"Person","name":"Aria Srinivasan","url":"https://www.linkedin.com/in/ariasrinivasan/"}],"datePublished":"2026-11-05T00:00-08:00"}},{"@type":"ListItem","position":2,"item":{"@type":"BlogPosting","headline":"Stripe on Stripe: What we learned moving $1B in vendor payments to Global Payouts","url":"https://stripe.com/blog/stripe-on-stripe-what-we-learned-moving-1b-in-vendor-payments-to-global-payouts","author":[{"@type":"Person","name":"Yash Patni","url":"https://www.linkedin.com/in/ypatni/"},{"@type":"Person","name":"Hammad Akhtar","url":"https://www.linkedin.com/in/hammadakhtar/"}],"datePublished":"2026-10-30T00:00-07:00"}},{"@type":"ListItem","position":3,"item":{"@type":"BlogPosting","headline":"How the fastest-growing enterprises on Stripe scale globally","url":"https://stripe.com/blog/how-the-fastest-growing-enterprises-on-stripe-scale-globally","author":[{"@type":"Person","name":"Fran Ryan","url":"https://www.linkedin.com/in/franjryan/?isSelfProfile=false"}],"datePublished":"2026-10-27T00:00-07:00"}},{"@type":"ListItem","position":4,"item":{"@type":"BlogPosting","headline":"Trends from Money20/20 2026: The rise of “hidden” financial services ","url":"https://stripe.com/blog/trends-from-money20-20-2026-the-rise-of-hidden-financial-services","author":[{"@type":"Person","name":"Fergal Madigan","url":"https://www.linkedin.com/in/fergal-madigan-29927941/"}],"datePublished":"2026-10-22T00:00-07:00"}},{"@type":"ListItem","position":5,"item":{"@type":"BlogPosting","headline":"Stripe survey: Four trends reshaping how SaaS platforms compete in the AI era","url":"https://stripe.com/blog/saas-platform-trends-in-AI-era","author":[{"@type":"Person","name":"Michaela Rhode","url":"https://www.linkedin.com/in/michaela-rhode-73921718/"}],"datePublished":"2026-10-19T00:00-07:00"}},{"@type":"ListItem","position":6,"item":{"@type":"BlogPosting","headline":"New ways for fintechs to move money and expand globally","url":"https://stripe.com/blog/new-ways-for-fintechs-to-move-money-and-expand-globally","author":[{"@type":"Person","name":"Neetika Bansal","url":"https://www.linkedin.com/in/neetika-bansal/"}],"datePublished":"2026-10-16T00:00-07:00"}},{"@type":"ListItem","position":7,"item":{"@type":"BlogPosting","headline":"Sync real-time Stripe data to Postgres with Stripe Data Pipeline","url":"https://stripe.com/blog/real-time-stripe-data-postgres","author":[{"@type":"Person","name":"Chris Zou","url":"https://www.linkedin.com/in/chris-atwood-zou/"}],"datePublished":"2026-10-15T00:00-07:00"}},{"@type":"ListItem","position":8,"item":{"@type":"BlogPosting","headline":"The “alien” economics of AI monetization","url":"https://stripe.com/blog/economics-of-ai-monetization","author":[{"@type":"Person","name":"James Brown","url":"https://www.linkedin.com/in/james-brown-0238ba23/"}],"datePublished":"2026-10-13T00:00-07:00"}},{"@type":"ListItem","position":9,"item":{"@type":"BlogPosting","headline":"Why I tried to kill token billing (and why we kept it)","url":"https://stripe.com/blog/where-pricing-is-headed","author":[{"@type":"Person","name":"Scott Woody","url":"https://www.linkedin.com/in/scott-woody-21677121/"}],"datePublished":"2026-10-01T00:00-07:00"}}]}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"Stripe Blog: Online Payment Solutions Blog","url":"https://stripe.com/blog","mainEntity":{"@type":"ItemList","name":"Latest articles","itemListOrder":"http://schema.org/ItemListOrderDescending","numberOfItems":9,"itemListElement":[{"@type":"ListItem","position":1,"item":{"@type":"BlogPosting","headline":"Give your agents controlled access to analyze your data and move funds","url":"https://stripe.com/blog/give-your-agents-controlled-access-to-analyze-your-data-and-move-funds","author":[{"@type":"Person","name":"Meredith Neyrand","url":"https://twitter.com/MeredithNeyrand"}],"datePublished":"2026-11-19T00:00-08:00"}},{"@type":"ListItem","position":2,"item":{"@type":"BlogPosting","headline":"Analyze your Stripe data directly with your agent ","url":"https://stripe.com/blog/analyze-your-stripe-data-directly-with-your-agent","author":[{"@type":"Person","name":"Aria Srinivasan","url":"https://www.linkedin.com/in/ariasrinivasan/"}],"datePublished":"2026-11-05T00:00-08:00"}},{"@type":"ListItem","position":3,"item":{"@type":"BlogPosting","headline":"Stripe on Stripe: What we learned moving $1B in vendor payments to Global Payouts","url":"https://stripe.com/blog/stripe-on-stripe-what-we-learned-moving-1b-in-vendor-payments-to-global-payouts","author":[{"@type":"Person","name":"Yash Patni","url":"https://www.linkedin.com/in/ypatni/"},{"@type":"Person","name":"Hammad Akhtar","url":"https://www.linkedin.com/in/hammadakhtar/"}],"datePublished":"2026-10-30T00:00-07:00"}},{"@type":"ListItem","position":4,"item":{"@type":"BlogPosting","headline":"How the fastest-growing enterprises on Stripe scale globally","url":"https://stripe.com/blog/how-the-fastest-growing-enterprises-on-stripe-scale-globally","author":[{"@type":"Person","name":"Fran Ryan","url":"https://www.linkedin.com/in/franjryan/?isSelfProfile=false"}],"datePublished":"2026-10-27T00:00-07:00"}},{"@type":"ListItem","position":5,"item":{"@type":"BlogPosting","headline":"Trends from Money20/20 2026: The rise of “hidden” financial services ","url":"https://stripe.com/blog/trends-from-money20-20-2026-the-rise-of-hidden-financial-services","author":[{"@type":"Person","name":"Fergal Madigan","url":"https://www.linkedin.com/in/fergal-madigan-29927941/"}],"datePublished":"2026-10-22T00:00-07:00"}},{"@type":"ListItem","position":6,"item":{"@type":"BlogPosting","headline":"Stripe survey: Four trends reshaping how SaaS platforms compete in the AI era","url":"https://stripe.com/blog/saas-platform-trends-in-AI-era","author":[{"@type":"Person","name":"Michaela Rhode","url":"https://www.linkedin.com/in/michaela-rhode-73921718/"}],"datePublished":"2026-10-19T00:00-07:00"}},{"@type":"ListItem","position":7,"item":{"@type":"BlogPosting","headline":"New ways for fintechs to move money and expand globally","url":"https://stripe.com/blog/new-ways-for-fintechs-to-move-money-and-expand-globally","author":[{"@type":"Person","name":"Neetika Bansal","url":"https://www.linkedin.com/in/neetika-bansal/"}],"datePublished":"2026-10-16T00:00-07:00"}},{"@type":"ListItem","position":8,"item":{"@type":"BlogPosting","headline":"Sync real-time Stripe data to Postgres with Stripe Data Pipeline","url":"https://stripe.com/blog/real-time-stripe-data-postgres","author":[{"@type":"Person","name":"Chris Zou","url":"https://www.linkedin.com/in/chris-atwood-zou/"}],"datePublished":"2026-10-15T00:00-07:00"}},{"@type":"ListItem","position":9,"item":{"@type":"BlogPosting","headline":"The “alien” economics of AI monetization","url":"https://stripe.com/blog/economics-of-ai-monetization","author":[{"@type":"Person","name":"James Brown","url":"https://www.linkedin.com/in/james-brown-0238ba23/"}],"datePublished":"2026-10-13T00:00-07:00"}}]}}</script>
     </div>
   </body>
 </html>
